@@ -1,0 +1,14 @@
+com\demo\sorteos\AdminUI.class
+com\demo\sorteos\Modulo1Admin$AdminService.class
+com\demo\sorteos\Modulo1Admin$Repo.class
+com\demo\sorteos\ContadorUI.class
+com\demo\sorteos\SoapClient.class
+com\demo\sorteos\Modulo1Admin$Cliente.class
+com\demo\sorteos\Modulo1Admin$Estatus.class
+com\demo\sorteos\Modulo1Admin.class
+com\demo\sorteos\Modulo1Admin$Sorteo.class
+com\demo\sorteos\AdminUI$1.class
+com\demo\sorteos\SoapAdmin.class
+com\demo\sorteos\SorteosSoapApi.class
+com\demo\sorteos\ContadorUI$1.class
+com\demo\sorteos\Modulo1Admin$Participante.class
